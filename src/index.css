@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* She Sells Practice Portal — design system.
+   Brand palette: primary #591c19, secondary #e4a4bd, background #ffffff.
+   All colors MUST be HSL. */
+
+@font-face {
+  font-family: 'Ivy Ora Display';
+  src: url('/fonts/IvyOraDisplay-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 3 30% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 3 30% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 3 30% 12%;
+
+    /* primary: #591c19 */
+    --primary: 3 56% 22%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 337 54% 77%;
+
+    /* secondary: #e4a4bd */
+    --secondary: 337 54% 77%;
+    --secondary-foreground: 3 56% 22%;
+
+    --muted: 337 40% 96%;
+    --muted-foreground: 3 15% 38%;
+
+    --accent: 337 54% 77%;
+    --accent-foreground: 3 56% 22%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 337 30% 90%;
+    --input: 337 30% 90%;
+    --ring: 3 56% 22%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 215 28% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 215 28% 13%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 215 28% 13%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 3 56% 32%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 337 54% 77%;
+
+    --secondary: 337 30% 25%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 215 25% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 38 92% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 211 100% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+@layer utilities {
+  .safe-top    { padding-top: env(safe-area-inset-top); }
+  .safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+  .safe-left   { padding-left: env(safe-area-inset-left); }
+  .safe-right  { padding-right: env(safe-area-inset-right); }
+}

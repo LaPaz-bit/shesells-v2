@@ -1,0 +1,4 @@
+project_id = "asvicilujcyfnatgqnzt"
+
+[functions.email-hook]
+verify_jwt = false
